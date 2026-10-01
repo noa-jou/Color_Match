@@ -867,19 +867,13 @@ I had forgotten where my existing SSH public key was stored.
 The public key was located at:
 
 ```text
-~/.ssh/id_ed25519.pub
-```
-
-or:
-
-```text
-/home/katejou/.ssh/id_ed25519.pub
+~/.ssh/id_XXX.pub
 ```
 
 The corresponding private key was:
 
 ```text
-~/.ssh/id_ed25519
+~/.ssh/id_XXX
 ```
 
 The `.pub` file is the public key that can be shared with services such as GitHub.
